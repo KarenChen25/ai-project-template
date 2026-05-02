@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Falling Poem</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; overflow: hidden; }
+    #status {
+      position: fixed;
+      top: 28px; left: 0; right: 0;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.35);
+      font-family: Georgia, serif;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="status">generating poem…</div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
+  <script src="poem.js"></script>
+</body>
+</html>
